@@ -14,8 +14,10 @@ The simulated network includes:
 - Dedicated office: Supports desktop computers and shared network resources.
 - Wireless clients: Laptops and smartphones connect over Wi-Fi.
 - Network printer: Shared printer available on the home network.
+
 ## Network Devices
 
+| Time (as recorded) | Event ID | Observed details | Interpretation |
 
 | Device | Quantity	Intended role |
 
