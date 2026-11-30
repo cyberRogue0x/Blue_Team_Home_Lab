@@ -17,9 +17,8 @@ The simulated network includes:
 
 ## Network Devices
 
-| Time (as recorded) | Event ID | Observed details | Interpretation |
 
-| Device | Quantity	Intended role |
+| Device | Quantity	| Intended role |
 
 |---|---|---|
 | Wireless router | 1 | Wireless access, central connectivity and DHCP |
