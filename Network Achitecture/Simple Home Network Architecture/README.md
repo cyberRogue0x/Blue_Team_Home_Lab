@@ -15,23 +15,26 @@ The simulated network includes:
 - Wireless clients: Laptops and smartphones connect over Wi-Fi.
 - Network printer: Shared printer available on the home network.
 ## Network Devices
+
+
+| Device | Quantity	Intended role |
+
 |---|---|---|
-|Device | Quantity	Intended role |
-|Wireless router | 1 | Wireless access, central connectivity and DHCP |
-|Network switch | 1 | Wired network expansion |
-|Desktop PCs | 6 | Desktop and office computing |
-|Laptops | 5 | Wireless computing |
-|Smartphones | 5 | Wireless mobile access |
-|Network printer | 1 | Shared printing |
+| Wireless router | 1 | Wireless access, central connectivity and DHCP |
+| Network switch | 1 | Wired network expansion |
+| Desktop PCs | 6 | Desktop and office computing |
+| Laptops | 5 | Wireless computing |
+| Smartphones | 5 | Wireless mobile access |
+| Network printer | 1 | Shared printing |
 
 
 ## Wireless Network Configuration
 The router is configured with three wireless network names (SSIDs):
 |---|---|---|
-|SSID	| Band | Intended users |
-|Cyber 1 | 5 GHz | Household users |
-|Cyber 2 | 5 GHz | Household users |
-|Guest | 2.4 GHz | Visitors |
+| SSID	| Band | Intended users |
+| Cyber 1 | 5 GHz | Household users |
+| Cyber 2 | 5 GHz | Household users |
+| Guest | 2.4 GHz | Visitors |
 
 
 The household SSIDs use the 5 GHz band, while visitors are directed to the Guest SSID on the 2.4 GHz band.
