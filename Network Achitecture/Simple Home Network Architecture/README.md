@@ -61,7 +61,21 @@ The home router acts as the DHCP server and dynamically assigns IP configuration
 - DHCP
 - Ethernet networking
 - 2.4 GHz and 5 GHz Wi-Fi
-Screenshots
+
+## Skills Learned
+- Network Topology Design
+- Cisco Packet Tracer
+- Router Configuration
+- DHCP Configuration
+- Wireless Network Configuration
+- 2.4 GHz and 5 GHz Wi-Fi
+- Ethernet Networking
+- Network Device Integration
+- Network Infrastructure Planning
+- Network Connectivity Testing
+- Basic Network Troubleshooting
+- Technical Documentation
+<!--Screenshots
 Add screenshots from the Packet Tracer project in the screenshots/ directory and embed them here.
 Physical Layout
 <!-- Add a screenshot: screenshots/physical_layout.png -->Logical Network Topology
