@@ -19,7 +19,6 @@ The simulated network includes:
 
 
 | Device | Quantity	| Intended role |
-
 |---|---|---|
 | Wireless router | 1 | Wireless access, central connectivity and DHCP |
 | Network switch | 1 | Wired network expansion |
@@ -31,8 +30,8 @@ The simulated network includes:
 
 ## Wireless Network Configuration
 The router is configured with three wireless network names (SSIDs):
-|---|---|---|
 | SSID	| Band | Intended users |
+|---|---|---|
 | Cyber 1 | 5 GHz | Household users |
 | Cyber 2 | 5 GHz | Household users |
 | Guest | 2.4 GHz | Visitors |
